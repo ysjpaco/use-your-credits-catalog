@@ -1,0 +1,646 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-11-30",
+  "cards": [
+    {
+      "id": "amex-platinum",
+      "name": "Platinum Card",
+      "issuer": "American Express",
+      "annualFee": 895,
+      "credits": [
+        {
+          "id": "amex-platinum-uber-cash",
+          "name": "Uber Cash",
+          "amount": 15,
+          "cadence": "monthly",
+          "note": "Extra $20 in December; add the card to your Uber account and pay with an Amex card for U.S. rides or Uber Eats.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "amex-platinum-digital-entertainment",
+          "name": "Digital Entertainment",
+          "amount": 25,
+          "cadence": "monthly",
+          "note": "Eligible services include Disney+, Hulu, ESPN, Peacock, NYT, WSJ, YouTube Premium/TV, and Paramount+.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-walmart-plus",
+          "name": "Walmart+",
+          "amount": 12.95,
+          "cadence": "monthly",
+          "note": "Covers a monthly Walmart+ membership (plus tax) paid with the card; Plus-Ups excluded.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "amex-platinum-resy",
+          "name": "Resy Dining",
+          "amount": 100,
+          "cadence": "quarterly",
+          "note": "U.S. Resy restaurant purchases paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-lululemon",
+          "name": "lululemon",
+          "amount": 75,
+          "cadence": "quarterly",
+          "note": "U.S. lululemon store and online purchases (excludes outlets).",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-lodging",
+          "name": "Lodging (FHR / Hotel Collection / Airbnb Luxe)",
+          "amount": 300,
+          "cadence": "semiannual",
+          "note": "Prepaid Fine Hotels + Resorts, The Hotel Collection (2-night min), or Airbnb Luxe via Amex Travel; FHR needs 2 nights from Jan 1, 2027.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "amex-platinum-equinox",
+          "name": "Equinox",
+          "amount": 300,
+          "cadence": "annual",
+          "note": "Equinox club memberships or Equinox+ app subscriptions paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-clear-plus",
+          "name": "CLEAR+",
+          "amount": 219,
+          "cadence": "annual",
+          "note": "Pay for a CLEAR+ membership with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-airline-fee",
+          "name": "Airline Incidental Fee",
+          "amount": 200,
+          "cadence": "annual",
+          "note": "Incidental fees (bags, seats, etc.) on the one qualifying airline you select; not tickets.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-oura",
+          "name": "Oura Ring",
+          "amount": 200,
+          "cadence": "annual",
+          "note": "Oura Ring hardware purchased at ouraring.com with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-uber-one",
+          "name": "Uber One Membership",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Auto-renewing Uber One membership paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-platinum-airbnb-experiences",
+          "name": "Airbnb Experiences",
+          "amount": 250,
+          "cadence": "annual",
+          "note": "New Oct 2026; unlocks only after a qualifying prepaid Airbnb Luxe booking via Amex Travel.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "amex-platinum-global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years ($120 Global Entry or up to $85 TSA PreCheck); charge the application fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "amex-gold",
+      "name": "Gold Card",
+      "issuer": "American Express",
+      "annualFee": 325,
+      "credits": [
+        {
+          "id": "amex-gold-uber-cash",
+          "name": "Uber Cash",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "Add the card to your Uber account; use on U.S. rides or Uber Eats.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "amex-gold-dining",
+          "name": "Dining Credit",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "Grubhub/Seamless, Buffalo Wild Wings, Five Guys, The Cheesecake Factory, or Wonder.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-gold-resy",
+          "name": "Resy Dining",
+          "amount": 50,
+          "cadence": "semiannual",
+          "note": "U.S. Resy restaurant purchases paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-gold-dunkin",
+          "name": "Dunkin'",
+          "amount": 7,
+          "cadence": "monthly",
+          "note": "Purchases at U.S. Dunkin' locations.",
+          "requiresEnrollment": true
+        }
+      ]
+    },
+    {
+      "id": "amex-green",
+      "name": "Green Card",
+      "issuer": "American Express",
+      "annualFee": 150,
+      "credits": [
+        {
+          "id": "amex-green-clear-plus",
+          "name": "CLEAR+",
+          "amount": 219,
+          "cadence": "annual",
+          "note": "Pay for a CLEAR+ membership with the card; credit posts automatically.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "amex-blue-cash-preferred",
+      "name": "Blue Cash Preferred Card",
+      "issuer": "American Express",
+      "annualFee": 95,
+      "credits": [
+        {
+          "id": "amex-blue-cash-preferred-disney-streaming",
+          "name": "Disney Streaming",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "Disney+, Hulu, or ESPN subscriptions paid with the card; no minimum spend.",
+          "requiresEnrollment": true
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-reserve",
+      "name": "Sapphire Reserve",
+      "issuer": "Chase",
+      "annualFee": 795,
+      "credits": [
+        {
+          "id": "chase-sapphire-reserve-travel",
+          "name": "Annual Travel Credit",
+          "amount": 300,
+          "cadence": "annual",
+          "note": "Applied automatically to any travel purchase; resets each account anniversary year.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "chase-sapphire-reserve-the-edit",
+          "name": "The Edit Hotel Credit",
+          "amount": 500,
+          "cadence": "annual",
+          "note": "Issued as two $250 credits, each for a prepaid 2+ night stay booked via The Edit on Chase Travel.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "chase-sapphire-reserve-exclusive-tables",
+          "name": "Exclusive Tables Dining",
+          "amount": 150,
+          "cadence": "semiannual",
+          "note": "Dining at Sapphire Reserve Exclusive Tables restaurants (OpenTable); Jan-Jun and Jul-Dec.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "chase-sapphire-reserve-stubhub",
+          "name": "StubHub / viagogo",
+          "amount": 150,
+          "cadence": "semiannual",
+          "note": "Tickets on StubHub or viagogo; one-time activation required; through Dec 31, 2027.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "chase-sapphire-reserve-doordash-restaurant",
+          "name": "DoorDash Restaurant Promo",
+          "amount": 15,
+          "cadence": "monthly",
+          "note": "One restaurant-order promo per month; requires activated complimentary DashPass.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "chase-sapphire-reserve-doordash-nonrestaurant",
+          "name": "DoorDash Non-Restaurant Promos",
+          "amount": 20,
+          "cadence": "monthly",
+          "note": "Two $10 promos per month on grocery/retail orders; requires activated DashPass.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "chase-sapphire-reserve-lyft",
+          "name": "Lyft",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "In-app Lyft credit added on the 1st of each month; through Sept 30, 2027.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "chase-sapphire-reserve-peloton",
+          "name": "Peloton",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "Peloton membership paid with the card; activation required; through Dec 31, 2027.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "chase-sapphire-reserve-global-entry",
+          "name": "Global Entry / TSA PreCheck / NEXUS",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years; charge the application fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "chase-sapphire-preferred",
+      "name": "Sapphire Preferred",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "credits": [
+        {
+          "id": "chase-sapphire-preferred-hotel",
+          "name": "Chase Travel Hotel Credit",
+          "amount": 100,
+          "cadence": "annual",
+          "note": "Hotel stays booked through Chase Travel; resets each account anniversary year.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "chase-sapphire-preferred-doordash",
+          "name": "DoorDash Non-Restaurant Promo",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "One $10 off non-restaurant order per month; requires activated complimentary DashPass.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "chase-sapphire-preferred-global-entry",
+          "name": "Global Entry / TSA PreCheck / NEXUS",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years; added in the June 2026 refresh; charge the application fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "capital-one-venture-x",
+      "name": "Venture X",
+      "issuer": "Capital One",
+      "annualFee": 395,
+      "credits": [
+        {
+          "id": "capital-one-venture-x-travel",
+          "name": "Capital One Travel Credit",
+          "amount": 300,
+          "cadence": "annual",
+          "note": "Bookings made through Capital One Travel; resets each account anniversary year.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "capital-one-venture-x-global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years; charge the application fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-premier",
+      "name": "Strata Premier",
+      "issuer": "Citi",
+      "annualFee": 95,
+      "credits": [
+        {
+          "id": "citi-strata-premier-hotel",
+          "name": "Annual Hotel Savings",
+          "amount": 100,
+          "cadence": "annual",
+          "note": "$100 off a single prepaid hotel stay of $500+ (before taxes/fees) booked via Citi Travel; calendar year.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "citi-strata-elite",
+      "name": "Strata Elite",
+      "issuer": "Citi",
+      "annualFee": 595,
+      "credits": [
+        {
+          "id": "citi-strata-elite-hotel",
+          "name": "Citi Travel Hotel Credit",
+          "amount": 300,
+          "cadence": "annual",
+          "note": "Prepaid hotel stay of 2+ nights booked via Citi Travel; calendar year.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "citi-strata-elite-splurge",
+          "name": "Splurge Credit",
+          "amount": 200,
+          "cadence": "annual",
+          "note": "Purchases with up to 2 chosen brands: 1stDibs, American Airlines, Best Buy, Future, or Live Nation.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "citi-strata-elite-blacklane",
+          "name": "Blacklane",
+          "amount": 100,
+          "cadence": "semiannual",
+          "note": "Blacklane chauffeur rides paid with the card; Jan-Jun and Jul-Dec.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "citi-strata-elite-global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years; charge the application fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "amex-business-platinum",
+      "name": "Business Platinum Card",
+      "issuer": "American Express",
+      "annualFee": 895,
+      "credits": [
+        {
+          "id": "amex-business-platinum-hotel",
+          "name": "Hotel (FHR / Hotel Collection / Airbnb Luxe)",
+          "amount": 300,
+          "cadence": "semiannual",
+          "note": "Prepaid bookings via Amex Travel; Hotel Collection and Airbnb Luxe need 2 nights, FHR too from Jan 1, 2027.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "amex-business-platinum-dell",
+          "name": "Dell Technologies",
+          "amount": 150,
+          "cadence": "annual",
+          "note": "U.S. purchases made directly with Dell.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-dell-bonus",
+          "name": "Dell Bonus Credit",
+          "amount": 1000,
+          "cadence": "annual",
+          "note": "Extra credit after spending $5,000+ directly with Dell in a calendar year.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-adobe",
+          "name": "Adobe",
+          "amount": 250,
+          "cadence": "annual",
+          "note": "Triggered after $600+ in U.S. purchases directly with Adobe in a calendar year.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-indeed",
+          "name": "Indeed",
+          "amount": 90,
+          "cadence": "quarterly",
+          "note": "U.S. purchases with Indeed.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-hilton",
+          "name": "Hilton",
+          "amount": 50,
+          "cadence": "quarterly",
+          "note": "Direct purchases at Hilton properties; requires Hilton for Business membership.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-wireless",
+          "name": "Wireless Telephone",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "Purchases directly from U.S. wireless providers; limited to select merchants from Feb 17, 2027.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-chatgpt",
+          "name": "ChatGPT Business",
+          "amount": 300,
+          "cadence": "annual",
+          "note": "U.S. purchases of ChatGPT Business paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-airline-fee",
+          "name": "Airline Incidental Fee",
+          "amount": 200,
+          "cadence": "annual",
+          "note": "Incidental fees on the one qualifying airline you select.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-clear-plus",
+          "name": "CLEAR+",
+          "amount": 219,
+          "cadence": "annual",
+          "note": "Pay for a CLEAR+ membership with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-platinum-global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years ($120 Global Entry or up to $85 TSA PreCheck); charge the fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "amex-business-gold",
+      "name": "Business Gold Card",
+      "issuer": "American Express",
+      "annualFee": 375,
+      "credits": [
+        {
+          "id": "amex-business-gold-flexible-business",
+          "name": "Flexible Business Credit",
+          "amount": 20,
+          "cadence": "monthly",
+          "note": "U.S. purchases at Grubhub, office supply stores, or UPS.com (UPS replaced FedEx Oct 1, 2026).",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-gold-walmart-plus",
+          "name": "Walmart+",
+          "amount": 12.95,
+          "cadence": "monthly",
+          "note": "Covers a monthly Walmart+ membership (plus tax) paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-gold-chatgpt",
+          "name": "ChatGPT Business",
+          "amount": 300,
+          "cadence": "annual",
+          "note": "U.S. purchases of ChatGPT Business paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "amex-business-gold-squarespace",
+          "name": "Squarespace",
+          "amount": 150,
+          "cadence": "annual",
+          "note": "U.S. Squarespace purchases paid with the card.",
+          "requiresEnrollment": true
+        }
+      ]
+    },
+    {
+      "id": "hilton-honors-aspire",
+      "name": "Hilton Honors Aspire Card",
+      "issuer": "American Express",
+      "annualFee": 550,
+      "credits": [
+        {
+          "id": "hilton-honors-aspire-resort",
+          "name": "Hilton Resort Credit",
+          "amount": 200,
+          "cadence": "semiannual",
+          "note": "Eligible charges at participating Hilton resorts; Jan-Jun and Jul-Dec.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "hilton-honors-aspire-flight",
+          "name": "Flight Credit",
+          "amount": 50,
+          "cadence": "quarterly",
+          "note": "Flights booked directly with an airline or via AmexTravel.com.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "hilton-honors-aspire-clear-plus",
+          "name": "CLEAR+",
+          "amount": 219,
+          "cadence": "annual",
+          "note": "Pay for a CLEAR+ membership with the card.",
+          "requiresEnrollment": true
+        }
+      ]
+    },
+    {
+      "id": "hilton-honors-surpass",
+      "name": "Hilton Honors Surpass Card",
+      "issuer": "American Express",
+      "annualFee": 150,
+      "credits": [
+        {
+          "id": "hilton-honors-surpass-hilton",
+          "name": "Hilton Credit",
+          "amount": 50,
+          "cadence": "quarterly",
+          "note": "Purchases made directly with a Hilton property.",
+          "requiresEnrollment": true
+        }
+      ]
+    },
+    {
+      "id": "marriott-bonvoy-brilliant",
+      "name": "Marriott Bonvoy Brilliant Card",
+      "issuer": "American Express",
+      "annualFee": 650,
+      "credits": [
+        {
+          "id": "marriott-bonvoy-brilliant-dining",
+          "name": "Dining Credit",
+          "amount": 25,
+          "cadence": "monthly",
+          "note": "Eligible purchases at restaurants worldwide.",
+          "requiresEnrollment": true
+        }
+      ]
+    },
+    {
+      "id": "delta-skymiles-reserve",
+      "name": "Delta SkyMiles Reserve Card",
+      "issuer": "American Express",
+      "annualFee": 650,
+      "credits": [
+        {
+          "id": "delta-skymiles-reserve-resy",
+          "name": "Resy Dining",
+          "amount": 20,
+          "cadence": "monthly",
+          "note": "U.S. Resy restaurant purchases paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "delta-skymiles-reserve-rideshare",
+          "name": "Rideshare",
+          "amount": 10,
+          "cadence": "monthly",
+          "note": "Select U.S. rideshare purchases paid with the card.",
+          "requiresEnrollment": true
+        },
+        {
+          "id": "delta-skymiles-reserve-delta-stays",
+          "name": "Delta Stays",
+          "amount": 200,
+          "cadence": "annual",
+          "note": "Prepaid hotels or vacation rentals booked through Delta Stays on delta.com.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "delta-skymiles-reserve-global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years ($120 Global Entry or up to $85 TSA PreCheck); charge the fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    },
+    {
+      "id": "us-bank-altitude-reserve",
+      "name": "Altitude Reserve Visa Infinite",
+      "issuer": "U.S. Bank",
+      "annualFee": 400,
+      "credits": [
+        {
+          "id": "us-bank-altitude-reserve-travel",
+          "name": "Real-Time Travel Credit",
+          "amount": 325,
+          "cadence": "annual",
+          "note": "Since Dec 15, 2025 applies only to bookings via the U.S. Bank Travel Center; card closed to new applicants.",
+          "requiresEnrollment": false
+        },
+        {
+          "id": "us-bank-altitude-reserve-global-entry",
+          "name": "Global Entry / TSA PreCheck",
+          "amount": 120,
+          "cadence": "annual",
+          "note": "Once every 4 years; charge the application fee to the card.",
+          "requiresEnrollment": false
+        }
+      ]
+    }
+  ]
+}
