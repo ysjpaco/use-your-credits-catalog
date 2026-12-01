@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "lastUpdated": "2026-11-30",
   "cards": [
     {
@@ -203,10 +203,11 @@
         {
           "id": "chase-sapphire-reserve-the-edit",
           "name": "The Edit Hotel Credit",
-          "amount": 500,
+          "amount": 250,
           "cadence": "annual",
-          "note": "Issued as two $250 credits, each for a prepaid 2+ night stay booked via The Edit on Chase Travel.",
-          "requiresEnrollment": false
+          "note": "Two $250 credits per year, each for a prepaid 2+ night stay booked via The Edit on Chase Travel.",
+          "requiresEnrollment": false,
+          "usesPerPeriod": 2
         },
         {
           "id": "chase-sapphire-reserve-exclusive-tables",
@@ -235,10 +236,11 @@
         {
           "id": "chase-sapphire-reserve-doordash-nonrestaurant",
           "name": "DoorDash Non-Restaurant Promos",
-          "amount": 20,
+          "amount": 10,
           "cadence": "monthly",
           "note": "Two $10 promos per month on grocery/retail orders; requires activated DashPass.",
-          "requiresEnrollment": true
+          "requiresEnrollment": true,
+          "usesPerPeriod": 2
         },
         {
           "id": "chase-sapphire-reserve-lyft",

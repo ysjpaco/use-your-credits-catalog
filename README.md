@@ -41,5 +41,9 @@
 
 `cadence` is one of `monthly`, `quarterly`, `semiannual`, `annual`. Periods are calendar-based.
 
+`usesPerPeriod` is optional (default `1`). Use it for credits you can claim more than once per
+period, e.g. two $10 DoorDash promos a month: `"amount": 10, "usesPerPeriod": 2`. `amount` is
+always the value of one use.
+
 Benefit details were gathered from public sources in November 2026 and may be out of date —
 always check your card's official terms.
