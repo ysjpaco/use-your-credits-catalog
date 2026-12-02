@@ -24,6 +24,7 @@
       "name": "Platinum Card",
       "issuer": "American Express",
       "annualFee": 895,
+      "color": "#A7A9AC",
       "credits": [
         {
           "id": "amex-platinum-uber-cash",
@@ -44,6 +45,9 @@
 `usesPerPeriod` is optional (default `1`). Use it for credits you can claim more than once per
 period, e.g. two $10 DoorDash promos a month: `"amount": 10, "usesPerPeriod": 2`. `amount` is
 always the value of one use.
+
+`color` is optional: the card's real color as a hex code (e.g. `"#C8A24A"` for gold). The app
+shows it as a small card swatch. Cards without one show gray.
 
 Benefit details were gathered from public sources in November 2026 and may be out of date —
 always check your card's official terms.
