@@ -40,7 +40,9 @@
 }
 ```
 
-`cadence` is one of `monthly`, `quarterly`, `semiannual`, `annual`. Periods are calendar-based.
+`cadence` is one of `monthly`, `quarterly`, `semiannual`, `annual`, `every4years`. Periods are
+calendar-based; `every4years` runs in 4-year blocks starting Jan 1 (2024–2027, 2028–2031, ...).
+Older app versions that don't know a cadence ignore the whole update and keep their saved copy.
 
 `usesPerPeriod` is optional (default `1`). Use it for credits you can claim more than once per
 period, e.g. two $10 DoorDash promos a month: `"amount": 10, "usesPerPeriod": 2`. `amount` is
